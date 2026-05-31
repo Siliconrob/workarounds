@@ -14,6 +14,9 @@ def install_module() -> int:
     call_result = subprocess.check_call([sys.executable, '-m', 'pip', 'install', 'snowflake-connector-python'])
     return call_result
 
+def handler(event, context):
+    print(event)
+
 def run_test(inputs: InputOptions) -> None:
     import snowflake.connector as sc
     print(sc.__version__)
